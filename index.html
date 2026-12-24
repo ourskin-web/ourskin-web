@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ourskin — Deodoran Spray Tawas 60 ml</title>
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --text: #18201c;
+      --muted: #5a665f;
+      --accent: #1f6f54;
+      --accent-dark: #15523d;
+      --wa: #16a34a;
+      --wa-dark: #12803a;
+      --border: #e2e7e3;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 84px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: #fff;
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 36px 0 24px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .hero-copy {
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-media {
+      border-radius: 14px;
+      overflow: hidden;
+      background: #e7f3ee;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e7f3ee;
+      color: var(--accent-dark);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 4vw, 2.4rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 60ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Section */
+    section {
+      padding: 28px 0;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 18px;
+    }
+
+    /* Grid Varian */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .thumb {
+      border-radius: 12px;
+      background: #f3f5f4;
+      overflow: hidden;
+      padding: 6px;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .thumb img {
+      transform: scale(1.06);
+    }
+
+    .meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .price {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-top: 4px;
+    }
+
+    .qty-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px 8px;
+      font-size: 0.9rem;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .qty-val {
+      min-width: 20px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Info blocks */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .info-box h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .info-box ul,
+    .info-box ol {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .info-box li + li {
+      margin-top: 6px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Sticky Mobile Bar */
+    .sticky-wa {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sticky-wa small {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero-card {
+        padding: 36px;
+        grid-template-columns: 1.25fr 0.9fr;
+        align-items: center;
+      }
+      .sticky-wa {
+        display: none;
+      }
+      body {
+        padding-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">OURSKIN</a>
+      <a class="btn btn-wa" id="header-wa" target="_blank" rel="noopener">Order WA</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="badge">Ukuran Praktis 60 ml • 6 Varian Aroma</span>
+          <h1>Segar Seharian Tanpa Lengket, Siap Temani Aktivitasmu.</h1>
+          <p class="lead">
+            Deodoran spray berbahan tawas dengan formula ringan untuk penggunaan harian,
+            kerja, maupun olahraga. Pilih varian di bawah lalu kirim pesanan otomatis ke WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-wa" href="#katalog">Pilih Varian & Order</a>
+            <a class="btn btn-outline" href="#cara-pakai">Cara Pakai</a>
+          </div>
+          <div class="trust-row">
+            <span>✓ Pengiriman dari Tasikmalaya</span>
+            <span>✓ Bisa Transfer / COD (sesuai area)</span>
+            <span>✓ Terbuka untuk Reseller / Titip Jual</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="image/hero.jpg"
+            alt="Ourskin Deodoran Spray Tawas 60 ml"
+            onerror="this.onerror=null;this.src='image/original.jpg';"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog">
+      <h2 class="section-title">Pilihan Varian (60 ml)</h2>
+      <p class="section-sub">Atur jumlah botol, lalu klik tombol WhatsApp pada varian yang kamu mau.</p>
+      <div class="grid" id="variant-list"></div>
+    </section>
+
+    <section id="cara-pakai">
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>Cara Pakai</h3>
+          <ol>
+            <li>Pastikan ketiak dalam keadaan kering dan bersih.</li>
+            <li>Kocok botol perlahan sebelum dipakai.</li>
+            <li>Semprotkan 3–4 kali pada area yang bersih dan kering.</li>
+            <li>Tunggu beberapa detik hingga meresap sebelum berpakaian.</li>
+          </ol>
+        </div>
+        <div class="info-box">
+          <h3>FAQ Singkat</h3>
+          <ul>
+            <li><strong>Cek ongkir?</strong> Otomatis dihitung admin setelah kota/kecamatan dikirim.</li>
+            <li><strong>Titip jual / grosir?</strong> Klik tombol WA di atas dan tulis kebutuhan paketnya.</li>
+            <li><strong>Jam balas chat?</strong> Setiap hari sesuai jam operasional toko.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Ourskin</strong> — Tasikmalaya, Jawa Barat. Harga dan ketersediaan stok dikonfirmasi via WhatsApp.
+    </div>
+  </footer>
+
+  <div class="sticky-wa">
+    <div>
+      <small>Mulai dari</small>
+      <strong>Rp 15.000 / botol</strong>
+    </div>
+    <a class="btn btn-wa" id="sticky-wa" target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div>
+
+  <script>
+    const WA_NUMBER = "6289634720744";
+    const FALLBACK_IMG = "image/original.jpg";
+
+    const VARIANTS = [
+      { id: "original", name: "Original", note: "Netral, tanpa aroma menyengat", price: 15000, img: "image/original.jpg" },
+      { id: "jasmine", name: "Jasmine", note: "Manis, pekat, feminim, dan klasik", price: 15000, img: "image/jasmine.jpg" },
+      { id: "sakura", name: "Sakura", note: "Manis lembut, floral, ceria, dan beraroma (fruity) tipis", price: 15000, img: "image/sakura.jpg" },
+      { id: "ocean-fresh", name: "Ocean Fresh", note: "Segar, dingin, bersih, dan aquatic", price: 15000, img: "image/ocean-fresh.jpg" },
+      { id: "vanilla", name: "Vanilla", note: "Manis pekat, legit, hangat, dan beraroma makanan (gourmand)", price: 15000, img: "image/vanilla.jpg" },
+      { id: "white-musk", name: "White Musk", note: "Lembut, bersih, sedikit beraroma bedak (powdery)", price: 15000, img: "image/white-musk.jpg" },
+    ];
+
+    const formatRupiah = (n) =>
+      new Intl.NumberFormat("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 }).format(n);
+
+    function buildWaUrl(variantName, qty) {
+      const lines = [
+        "Halo admin Ourskin, saya mau order:",
+        "- Produk: Deodoran Spray Tawas 60 ml",
+        `- Varian: ${variantName}`,
+        `- Jumlah: ${qty} botol`,
+        "- Kota/Kecamatan: ",
+        "- Pembayaran: Transfer / COD",
+      ];
+      return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+    }
+
+    const listEl = document.getElementById("variant-list");
+
+    VARIANTS.forEach((v) => {
+      let qty = 1;
+      const card = document.createElement("article");
+      card.className = "card";
+      card.innerHTML = `
+        <div>
+          <div class="thumb">
+            <img
+              src="${v.img}"
+              alt="Ourskin ${v.name}"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='${FALLBACK_IMG}';"
+            />
+          </div>
+          <h3 style="margin-top:12px;font-size:1.05rem;">${v.name}</h3>
+          <p class="meta">${v.note} • 60 ml</p>
+          <div class="price">${formatRupiah(v.price)}</div>
+        </div>
+        <div style="display:grid;gap:10px;">
+          <div class="qty-row">
+            <span>Jumlah</span>
+            <div class="qty-controls">
+              <button type="button" class="qty-btn minus" aria-label="Kurangi jumlah">−</button>
+              <span class="qty-val">1</span>
+              <button type="button" class="qty-btn plus" aria-label="Tambah jumlah">+</button>
+            </div>
+          </div>
+          <a class="btn btn-wa order-btn" target="_blank" rel="noopener">Order ${v.name} via WA</a>
+        </div>
+      `;
+
+      const qtyVal = card.querySelector(".qty-val");
+      const orderBtn = card.querySelector(".order-btn");
+      const syncLink = () => {
+        qtyVal.textContent = qty;
+        orderBtn.href = buildWaUrl(v.name, qty);
+      };
+
+      card.querySelector(".minus").addEventListener("click", () => {
+        if (qty > 1) {
+          qty -= 1;
+          syncLink();
+        }
+      });
+
+      card.querySelector(".plus").addEventListener("click", () => {
+        qty += 1;
+        syncLink();
+      });
+
+      syncLink();
+      listEl.appendChild(card);
+    });
+
+    const generalUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo admin Ourskin, saya mau tanya stok dan info order.")}`;
+    document.getElementById("header-wa").href = generalUrl;
+    document.getElementById("sticky-wa").href = generalUrl;
+  </script>
+</body>
+</html>
