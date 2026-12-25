@@ -29,16 +29,17 @@
   <meta name="twitter:image:alt" content="Produk OURSKIN Deodorant Spray Potassium Alum 60 ml" />
   <style>
     :root {
-      --bg: #f6f7f5;
+      --bg: #f7f8f5;
       --surface: #ffffff;
-      --text: #18201c;
-      --muted: #5a665f;
-      --accent: #1f6f54;
-      --accent-dark: #15523d;
+      --text: #17251e;
+      --muted: #68756d;
+      --accent: #245b45;
+      --accent-dark: #173f30;
       --wa: #16a34a;
       --wa-dark: #12803a;
-      --border: #e2e7e3;
-      --radius: 16px;
+      --border: #e5e9e3;
+      --radius: 20px;
+      --gold: #b79a62;
     }
 
     * {
@@ -49,14 +50,14 @@
 
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background: linear-gradient(180deg, #f8faf7 0%, #f4f6f2 100%);
       color: var(--text);
       line-height: 1.55;
       padding-bottom: 84px;
     }
 
     .container {
-      max-width: 980px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0 18px;
     }
@@ -66,7 +67,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(250, 252, 249, 0.9);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
     }
@@ -75,13 +76,13 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 62px;
+      height: 70px;
     }
 
     .brand {
       font-weight: 800;
       font-size: 1.15rem;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.12em;
       text-decoration: none;
       color: var(--text);
     }
@@ -91,8 +92,8 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 11px 16px;
-      border-radius: 12px;
+      padding: 12px 20px;
+      border-radius: 999px;
       font-weight: 600;
       font-size: 0.95rem;
       text-decoration: none;
@@ -106,43 +107,45 @@
     }
 
     .btn-wa {
-      background: var(--wa);
+      background: var(--accent);
       color: #fff;
+      box-shadow: 0 8px 20px rgba(36, 91, 69, 0.14);
     }
 
     .btn-wa:hover {
-      background: var(--wa-dark);
+      background: var(--accent-dark);
     }
 
     .btn-outline {
       background: transparent;
       color: var(--text);
-      border: 1px solid var(--border);
+      border: 1px solid #cfd8d0;
     }
 
     /* Hero */
     .hero {
-      padding: 36px 0 24px;
+      padding: 42px 0 28px;
     }
 
     .hero-card {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 26px;
+      border: 1px solid #e7ebe5;
+      border-radius: 28px;
+      padding: 22px;
       display: grid;
       gap: 20px;
+      box-shadow: 0 18px 55px rgba(30, 55, 40, 0.06);
     }
 
     .hero-copy {
       display: grid;
-      gap: 16px;
+      gap: 18px;
     }
 
     .hero-media {
-      border-radius: 14px;
+      border-radius: 20px;
       overflow: hidden;
-      background: #e7f3ee;
+      background: #eef3ed;
     }
 
     .hero-media img {
@@ -153,19 +156,20 @@
 
     .badge {
       display: inline-block;
-      background: #e7f3ee;
-      color: var(--accent-dark);
+      background: #e9f0e9;
+      color: #28563f;
       font-weight: 600;
       font-size: 0.82rem;
       padding: 5px 11px;
       border-radius: 999px;
       width: fit-content;
+      letter-spacing: 0.03em;
     }
 
     h1 {
       font-size: clamp(1.65rem, 4vw, 2.4rem);
       line-height: 1.18;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.035em;
     }
 
     .lead {
@@ -189,41 +193,51 @@
 
     /* Section */
     section {
-      padding: 28px 0;
+      padding: 36px 0;
+      scroll-margin-top: 82px;
     }
 
     .section-title {
-      font-size: 1.35rem;
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
       margin-bottom: 6px;
+      letter-spacing: -0.025em;
     }
 
     .section-sub {
       color: var(--muted);
       font-size: 0.94rem;
       margin-bottom: 18px;
+      max-width: 66ch;
     }
 
     /* Grid Varian */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
     }
 
     .card {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
+      border: 1px solid #e7ebe5;
+      border-radius: 20px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
+      box-shadow: 0 8px 28px rgba(30, 55, 40, 0.035);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 34px rgba(30, 55, 40, 0.08);
     }
 
     .thumb {
-      border-radius: 12px;
-      background: #f3f5f4;
+      border-radius: 15px;
+      background: #f5f7f3;
       overflow: hidden;
       padding: 6px;
     }
@@ -233,6 +247,8 @@
       height: auto;
       display: block;
       border-radius: 8px;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
       transition: transform 0.25s ease;
     }
 
@@ -249,6 +265,7 @@
       font-weight: 700;
       font-size: 1.05rem;
       margin-top: 4px;
+      color: var(--accent-dark);
     }
 
     .qty-row {
@@ -271,7 +288,7 @@
     .qty-btn {
       width: 28px;
       height: 28px;
-      border-radius: 8px;
+      border-radius: 50%;
       border: 1px solid var(--border);
       background: var(--surface);
       font-weight: 700;
@@ -291,11 +308,16 @@
       gap: 16px;
     }
 
-    .info-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
+    .info-box,
+    .feature-card,
+    .promo-card,
+    .review-card,
+    .cart-panel {
+      background: #fff;
+      border: 1px solid #e6ebe5;
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 8px 28px rgba(30, 55, 40, 0.035);
     }
 
     .info-box h3 {
@@ -314,11 +336,167 @@
       margin-top: 6px;
     }
 
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+
+    .feature-card h3 {
+      margin: 8px 0 4px;
+      font-size: 1rem;
+    }
+
+    .feature-card p,
+    .review-card p,
+    .promo-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .feature-icon {
+      color: var(--accent);
+      font-size: 1.35rem;
+    }
+
+    .promo-card {
+      background: linear-gradient(135deg, #eef4ed, #faf8f0);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .promo-tag {
+      display: inline-block;
+      border: 1px solid #d8c9a8;
+      color: #816a3f;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .review-placeholder {
+      border-style: dashed;
+      background: #fbfcfa;
+    }
+
+    .review-note {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 12px;
+    }
+
+    .cart-fab {
+      position: fixed;
+      right: 18px;
+      bottom: 94px;
+      z-index: 35;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 18px;
+      background: #203f31;
+      color: #fff;
+      font: 600 0.92rem system-ui;
+      box-shadow: 0 10px 28px rgba(20, 50, 35, 0.25);
+      cursor: pointer;
+    }
+
+    .cart-count {
+      display: inline-grid;
+      place-items: center;
+      min-width: 22px;
+      height: 22px;
+      margin-left: 6px;
+      border-radius: 50%;
+      background: #d9c69c;
+      color: #26372d;
+      font-size: 0.78rem;
+    }
+
+    .cart-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 25, 19, 0.42);
+      z-index: 50;
+      display: none;
+    }
+
+    .cart-backdrop.open {
+      display: block;
+    }
+
+    .cart-panel {
+      position: absolute;
+      right: 0;
+      top: 0;
+      height: 100%;
+      width: min(440px, 100%);
+      border-radius: 22px 0 0 22px;
+      padding: 24px;
+      overflow: auto;
+      box-shadow: -16px 0 45px rgba(0, 0, 0, 0.12);
+    }
+
+    .cart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .cart-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .cart-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .cart-actions button,
+    .cart-close {
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 9px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      padding: 18px 0;
+      font-weight: 800;
+    }
+
+    .empty-cart {
+      color: var(--muted);
+      padding: 24px 0;
+      text-align: center;
+    }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 0;
       color: var(--muted);
       font-size: 0.88rem;
+      margin-top: 20px;
+      background: #f0f3ee;
     }
 
     /* Sticky Mobile Bar */
@@ -357,64 +535,22 @@
       }
     }
 
-    /* Premium storefront refinements */
-    :root { --bg:#f7f8f5; --surface:#fff; --text:#17251e; --muted:#68756d; --accent:#245b45; --accent-dark:#173f30; --border:#e5e9e3; --radius:20px; --gold:#b79a62; }
-    body { background:linear-gradient(180deg,#f8faf7 0%,#f4f6f2 100%); }
-    .container { max-width:1120px; }
-    header { background:rgba(250,252,249,.9); }
-    .brand { letter-spacing:.12em; }
-    .nav { height:70px; }
-    .btn { border-radius:999px; padding:12px 20px; }
-    .btn-wa { background:var(--accent); box-shadow:0 8px 20px rgba(36,91,69,.14); }
-    .btn-wa:hover { background:var(--accent-dark); }
-    .btn-outline { border-color:#cfd8d0; }
-    .hero { padding:42px 0 28px; }
-    .hero-card { border:1px solid #e7ebe5; border-radius:28px; padding:22px; box-shadow:0 18px 55px rgba(30,55,40,.06); }
-    .hero-copy { gap:18px; }
-    .hero-media { border-radius:20px; background:#eef3ed; }
-    .badge { background:#e9f0e9; color:#28563f; letter-spacing:.03em; }
-    h1 { letter-spacing:-.035em; }
-    section { padding:36px 0; scroll-margin-top:82px; }
-    .section-title { font-size:clamp(1.45rem,3vw,1.9rem); letter-spacing:-.025em; }
-    .section-sub { max-width:66ch; }
-    .grid { grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
-    .card { border-radius:20px; padding:16px; border-color:#e7ebe5; box-shadow:0 8px 28px rgba(30,55,40,.035); transition:transform .2s ease,box-shadow .2s ease; }
-    .card:hover { transform:translateY(-3px); box-shadow:0 16px 34px rgba(30,55,40,.08); }
-    .thumb { background:#f5f7f3; border-radius:15px; }
-    .thumb img { aspect-ratio:1/1; object-fit:contain; }
-    .price { color:var(--accent-dark); }
-    .qty-btn { border-radius:50%; }
-    .info-box,.feature-card,.promo-card,.review-card,.cart-panel { background:#fff; border:1px solid #e6ebe5; border-radius:20px; padding:22px; box-shadow:0 8px 28px rgba(30,55,40,.035); }
-    .feature-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; }
-    .feature-card h3 { margin:8px 0 4px; font-size:1rem; }
-    .feature-card p,.review-card p,.promo-card p { color:var(--muted); font-size:.92rem; }
-    .feature-icon { color:var(--accent); font-size:1.35rem; }
-    .promo-card { background:linear-gradient(135deg,#eef4ed,#faf8f0); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:18px; }
-    .promo-tag { display:inline-block; border:1px solid #d8c9a8; color:#816a3f; padding:5px 10px; border-radius:999px; font-size:.78rem; font-weight:700; }
-    .review-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
-    .review-placeholder { border-style:dashed; background:#fbfcfa; }
-    .cart-fab { position:fixed; right:18px; bottom:94px; z-index:35; border:0; border-radius:999px; padding:13px 18px; background:#203f31; color:white; font:600 .92rem system-ui; box-shadow:0 10px 28px rgba(20,50,35,.25); cursor:pointer; }
-    .cart-count { display:inline-grid; place-items:center; min-width:22px; height:22px; margin-left:6px; border-radius:50%; background:#d9c69c; color:#26372d; font-size:.78rem; }
-    .cart-backdrop { position:fixed; inset:0; background:rgba(15,25,19,.42); z-index:50; display:none; }
-    .cart-backdrop.open { display:block; }
-    .cart-panel { position:absolute; right:0; top:0; height:100%; width:min(440px,100%); border-radius:22px 0 0 22px; padding:24px; overflow:auto; box-shadow:-16px 0 45px rgba(0,0,0,.12); }
-    .cart-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:18px; }
-    .cart-line { display:flex; justify-content:space-between; gap:12px; padding:12px 0; border-bottom:1px solid var(--border); font-size:.92rem; }
-    .cart-actions { display:flex; gap:8px; align-items:center; }
-    .cart-actions button,.cart-close { border:1px solid var(--border); background:#fff; border-radius:9px; padding:5px 10px; cursor:pointer; }
-    .cart-total { display:flex; justify-content:space-between; padding:18px 0; font-weight:800; }
-    .empty-cart { color:var(--muted); padding:24px 0; text-align:center; }
-    .review-note { color:var(--muted); font-size:.82rem; margin-top:12px; }
-    footer { margin-top:20px; background:#f0f3ee; }
-    @media(max-width:600px) { .hero { padding-top:22px; } .hero-card { padding:16px; } .hero-actions .btn { width:100%; } .cart-fab { bottom:88px; right:14px; } }
-
+    @media (max-width: 600px) {
+      .hero { padding-top: 22px; }
+      .hero-card { padding: 16px; }
+      .hero-actions .btn { width: 100%; }
+      .cart-fab { bottom: 88px; right: 14px; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="container nav">
       <a class="brand" href="#">OURSKIN</a>
-      <div style="display:flex;gap:9px;align-items:center"><button class="btn btn-outline" id="open-cart" type="button">Keranjang <span class="cart-count" id="cart-count">0</span></button><a class="btn btn-wa" id="header-wa" target="_blank" rel="noopener">Order WA</a></div>
+      <div style="display:flex;gap:9px;align-items:center">
+        <button class="btn btn-outline" id="open-cart" type="button">Keranjang <span class="cart-count" id="cart-count">0</span></button>
+        <a class="btn btn-wa" id="header-wa" target="_blank" rel="noopener">Order WA</a>
+      </div>
     </div>
   </header>
 
@@ -460,7 +596,11 @@
 
     <section id="promo">
       <div class="promo-card">
-        <div><span class="promo-tag">PILIHAN PEMBELIAN</span><h2 class="section-title" style="margin-top:10px">Belanja satuan atau beberapa varian sekaligus</h2><p>Masukkan beberapa aroma ke keranjang. Admin akan membantu konfirmasi harga paket, stok, dan ongkir melalui WhatsApp.</p></div>
+        <div>
+          <span class="promo-tag">PILIHAN PEMBELIAN</span>
+          <h2 class="section-title" style="margin-top:10px">Belanja satuan atau beberapa varian sekaligus</h2>
+          <p>Masukkan beberapa aroma ke keranjang. Admin akan membantu konfirmasi harga paket, stok, dan ongkir melalui WhatsApp.</p>
+        </div>
         <a class="btn btn-wa" href="#katalog">Pilih Produk</a>
       </div>
     </section>
@@ -511,11 +651,18 @@
     </div>
   </footer>
 
+  <button class="cart-fab" id="cart-fab" type="button" aria-label="Buka keranjang belanja">
+    Keranjang <span class="cart-count" id="cart-count-fab">0</span>
+  </button>
+
   <div class="cart-backdrop" id="cart-backdrop" aria-hidden="true">
     <aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
-      <div class="cart-head"><h2 id="cart-title">Keranjang Belanja</h2><button class="cart-close" id="close-cart" type="button" aria-label="Tutup keranjang">✕</button></div>
+      <div class="cart-head">
+        <h2 id="cart-title">Keranjang Belanja</h2>
+        <button class="cart-close" id="close-cart" type="button" aria-label="Tutup keranjang">✕</button>
+      </div>
       <div id="cart-items"><p class="empty-cart">Keranjang masih kosong.</p></div>
-      <div class="cart-total"><span>Total sementara</span><span id="cart-total">Rp 0</span></div>
+      <div class="cart-total"><span>Total sementara</span><span id="cart-total">Rp 0</span></div>
       <p class="meta" style="margin-bottom:14px">Harga dihitung dari harga satuan yang tercantum. Ongkir, stok, dan kemungkinan harga paket dikonfirmasi admin.</p>
       <button class="btn btn-wa" id="checkout-cart" type="button" style="width:100%">Checkout via WhatsApp</button>
     </aside>
@@ -541,64 +688,156 @@
       { id: "white-musk", name: "White Musk", note: "Lembut, bersih, sedikit beraroma bedak (powdery)", price: 15000, img: "image/white-musk.jpg" },
     ];
     const cart = new Map();
-    const formatRupiah = n => new Intl.NumberFormat("id-ID", { style:"currency", currency:"IDR", maximumFractionDigits:0 }).format(n);
+    const formatRupiah = n => new Intl.NumberFormat("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 }).format(n);
     const listEl = document.getElementById("variant-list");
 
-    function buildCartMessage() {
-      const rows = [...cart.entries()].filter(([,qty]) => qty > 0);
-      const lines = ["Halo admin OURSKIN, saya ingin memesan:", "- Produk: Deodorant Spray Potassium Alum 60 ml"];
-      rows.forEach(([id,qty]) => {
-        const v = VARIANTS.find(item => item.id === id);
-        lines.push(`- ${v.name}: ${qty} botol (${formatRupiah(v.price * qty)})`);
-      });
-      const total = rows.reduce((sum,[id,qty]) => sum + VARIANTS.find(v=>v.id===id).price*qty,0);
-      lines.push(`- Total sementara: ${formatRupiah(total)}`, "- Kota/Kecamatan: ", "- Pembayaran: Transfer / COD", "Mohon konfirmasi stok, ongkir, dan harga paket jika tersedia.");
+    function buildVariantWaUrl(variant, qty) {
+      const lines = [
+        "Halo admin OURSKIN, saya mau order:",
+        "- Produk: Deodorant Spray 60 ml",
+        `- Varian: ${variant.name}`,
+        `- Jumlah: ${qty} botol`,
+        `- Total sementara: ${formatRupiah(variant.price * qty)}`,
+        "- Kota/Kecamatan: ",
+        "- Pembayaran: Transfer / COD"
+      ];
       return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
     }
-    function updateCart() {
-      const count = [...cart.values()].reduce((a,b)=>a+b,0);
-      document.getElementById("cart-count").textContent = count;
-      document.getElementById("cart-count-fab").textContent = count;
-      const rows = [...cart.entries()].filter(([,qty])=>qty>0);
-      const itemsEl = document.getElementById("cart-items");
-      if (!rows.length) itemsEl.innerHTML = '<p class="empty-cart">Keranjang masih kosong. Pilih varian favoritmu.</p>';
-      else itemsEl.innerHTML = rows.map(([id,qty]) => {
-        const v=VARIANTS.find(item=>item.id===id);
-        return `<div class="cart-line"><div><strong>${v.name}</strong><div class="meta">${formatRupiah(v.price)} × ${qty}</div></div><div class="cart-actions"><button type="button" data-cart-minus="${id}" aria-label="Kurangi ${v.name}">−</button><strong>${qty}</strong><button type="button" data-cart-plus="${id}" aria-label="Tambah ${v.name}">+</button></div></div>`;
-      }).join("");
-      const total=rows.reduce((sum,[id,qty])=>sum+VARIANTS.find(v=>v.id===id).price*qty,0);
-      document.getElementById("cart-total").textContent=formatRupiah(total);
-      itemsEl.querySelectorAll("[data-cart-minus]").forEach(btn=>btn.addEventListener("click",()=>changeCart(btn.dataset.cartMinus,-1)));
-      itemsEl.querySelectorAll("[data-cart-plus]").forEach(btn=>btn.addEventListener("click",()=>changeCart(btn.dataset.cartPlus,1)));
+
+    function buildCartMessage() {
+      const rows = [...cart.entries()].filter(([, qty]) => qty > 0);
+      const lines = ["Halo admin OURSKIN, saya ingin memesan:", "- Produk: Deodorant Spray Potassium Alum 60 ml"];
+      rows.forEach(([id, qty]) => {
+        const v = VARIANTS.find(item => item.id === id);
+        if (v) lines.push(`- ${v.name}: ${qty} botol (${formatRupiah(v.price * qty)})`);
+      });
+      const total = rows.reduce((sum, [id, qty]) => {
+        const v = VARIANTS.find(item => item.id === id);
+        return sum + (v ? v.price * qty : 0);
+      }, 0);
+      lines.push(
+        `- Total sementara: ${formatRupiah(total)}`,
+        "- Kota/Kecamatan: ",
+        "- Pembayaran: Transfer / COD",
+        "Mohon konfirmasi stok, ongkir, dan harga paket jika tersedia."
+      );
+      return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
     }
-    function changeCart(id,delta) {
-      const next=Math.max(0,(cart.get(id)||0)+delta);
-      if(next===0) cart.delete(id); else cart.set(id,next);
+
+    function updateCart() {
+      const count = [...cart.values()].reduce((a, b) => a + b, 0);
+      const countEl = document.getElementById("cart-count");
+      const fabCountEl = document.getElementById("cart-count-fab");
+      if (countEl) countEl.textContent = count;
+      if (fabCountEl) fabCountEl.textContent = count;
+
+      const rows = [...cart.entries()].filter(([, qty]) => qty > 0);
+      const itemsEl = document.getElementById("cart-items");
+      if (itemsEl) {
+        if (!rows.length) {
+          itemsEl.innerHTML = '<p class="empty-cart">Keranjang masih kosong. Pilih varian favoritmu.</p>';
+        } else {
+          itemsEl.innerHTML = rows.map(([id, qty]) => {
+            const v = VARIANTS.find(item => item.id === id);
+            if (!v) return "";
+            return `<div class="cart-line"><div><strong>${v.name}</strong><div class="meta">${formatRupiah(v.price)} × ${qty}</div></div><div class="cart-actions"><button type="button" data-cart-minus="${id}" aria-label="Kurangi ${v.name}">−</button><strong>${qty}</strong><button type="button" data-cart-plus="${id}" aria-label="Tambah ${v.name}">+</button></div></div>`;
+          }).join("");
+        }
+
+        itemsEl.querySelectorAll("[data-cart-minus]").forEach(btn => {
+          btn.addEventListener("click", () => changeCart(btn.dataset.cartMinus, -1));
+        });
+        itemsEl.querySelectorAll("[data-cart-plus]").forEach(btn => {
+          btn.addEventListener("click", () => changeCart(btn.dataset.cartPlus, 1));
+        });
+      }
+
+      const total = rows.reduce((sum, [id, qty]) => {
+        const v = VARIANTS.find(item => item.id === id);
+        return sum + (v ? v.price * qty : 0);
+      }, 0);
+      const totalEl = document.getElementById("cart-total");
+      if (totalEl) totalEl.textContent = formatRupiah(total);
+    }
+
+    function changeCart(id, delta) {
+      const next = Math.max(0, (cart.get(id) || 0) + delta);
+      if (next === 0) cart.delete(id);
+      else cart.set(id, next);
       updateCart();
     }
-    function openCart(){const el=document.getElementById("cart-backdrop");el.classList.add("open");el.setAttribute("aria-hidden","false");}
-    function closeCart(){const el=document.getElementById("cart-backdrop");el.classList.remove("open");el.setAttribute("aria-hidden","true");}
 
-    VARIANTS.forEach(v => {
-      const card=document.createElement("article"); card.className="card";
-      card.innerHTML=`<div><div class="thumb"><img src="${v.img}" alt="OURSKIN Deodorant Spray ${v.name} 60 ml" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';"></div><h3 style="margin-top:12px;font-size:1.05rem">${v.name}</h3><p class="meta">${v.note} • 60 ml</p><div class="price">${formatRupiah(v.price)}</div></div><div style="display:grid;gap:10px"><div class="qty-row"><span>Jumlah</span><div class="qty-controls"><button type="button" class="qty-btn minus" aria-label="Kurangi jumlah ${v.name}">−</button><span class="qty-val">1</span><button type="button" class="qty-btn plus" aria-label="Tambah jumlah ${v.name}">+</button></div></div><button type="button" class="btn btn-outline add-cart">Tambah ke Keranjang</button><a class="btn btn-wa order-btn" target="_blank" rel="noopener">Order ${v.name} via WA</a></div>`;
-      let qty=1; const qtyVal=card.querySelector(".qty-val");
-      card.querySelector(".minus").addEventListener("click",()=>{qty=Math.max(1,qty-1);qtyVal.textContent=qty;});
-      card.querySelector(".plus").addEventListener("click",()=>{qty+=1;qtyVal.textContent=qty;});
-      card.querySelector(".add-cart").addEventListener("click",()=>{changeCart(v.id,qty);openCart();});
-      card.querySelector(".order-btn").href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(["Halo admin OURSKIN, saya mau order:","- Produk: Deodorant Spray Potassium Alum 60 ml",`- Varian: ${v.name}`,`- Jumlah: ${qty} botol`,`- Total sementara: ${formatRupiah(v.price*qty)}`,"- Kota/Kecamatan: ","- Pembayaran: Transfer / COD"].join("\n"))}`;
-      card.querySelector(".order-btn").addEventListener("click",()=>{card.querySelector(".order-btn").href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(["Halo admin OURSKIN, saya mau order:","- Produk: Deodorant Spray Potassium Alum 60 ml",`- Varian: ${v.name}`,`- Jumlah: ${qty} botol`,`- Total sementara: ${formatRupiah(v.price*qty)}`,"- Kota/Kecamatan: ","- Pembayaran: Transfer / COD"].join("\n"))}`;});
-      listEl.appendChild(card);
+    function openCart() {
+      const el = document.getElementById("cart-backdrop");
+      if (!el) return;
+      el.classList.add("open");
+      el.setAttribute("aria-hidden", "false");
+    }
+
+    function closeCart() {
+      const el = document.getElementById("cart-backdrop");
+      if (!el) return;
+      el.classList.remove("open");
+      el.setAttribute("aria-hidden", "true");
+    }
+
+    if (listEl) {
+      VARIANTS.forEach(v => {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `<div><div class="thumb"><img src="${v.img}" alt="OURSKIN Deodorant Spray ${v.name} 60 ml" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';"></div><h3 style="margin-top:12px;font-size:1.05rem">${v.name}</h3><p class="meta">${v.note} • 60 ml</p><div class="price">${formatRupiah(v.price)}</div></div><div style="display:grid;gap:10px"><div class="qty-row"><span>Jumlah</span><div class="qty-controls"><button type="button" class="qty-btn minus" aria-label="Kurangi jumlah ${v.name}">−</button><span class="qty-val">1</span><button type="button" class="qty-btn plus" aria-label="Tambah jumlah ${v.name}">+</button></div></div><button type="button" class="btn btn-outline add-cart">Tambah ke Keranjang</button><a class="btn btn-wa order-btn" target="_blank" rel="noopener">Order ${v.name} via WA</a></div>`;
+
+        let qty = 1;
+        const qtyVal = card.querySelector(".qty-val");
+        const orderBtn = card.querySelector(".order-btn");
+
+        const syncOrderLink = () => {
+          if (orderBtn) orderBtn.href = buildVariantWaUrl(v, qty);
+        };
+        syncOrderLink();
+
+        card.querySelector(".minus")?.addEventListener("click", () => {
+          qty = Math.max(1, qty - 1);
+          qtyVal.textContent = qty;
+          syncOrderLink();
+        });
+        card.querySelector(".plus")?.addEventListener("click", () => {
+          qty += 1;
+          qtyVal.textContent = qty;
+          syncOrderLink();
+        });
+        card.querySelector(".add-cart")?.addEventListener("click", () => {
+          changeCart(v.id, qty);
+          openCart();
+        });
+
+        listEl.appendChild(card);
+      });
+    }
+
+    const generalUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo admin OURSKIN, saya mau tanya stok dan info order.")}`;
+    const headerWa = document.getElementById("header-wa");
+    const stickyWa = document.getElementById("sticky-wa");
+    if (headerWa) headerWa.href = generalUrl;
+    if (stickyWa) stickyWa.href = generalUrl;
+
+    document.getElementById("open-cart")?.addEventListener("click", openCart);
+    document.getElementById("cart-fab")?.addEventListener("click", openCart);
+    document.getElementById("close-cart")?.addEventListener("click", closeCart);
+    document.getElementById("cart-backdrop")?.addEventListener("click", e => {
+      if (e.target.id === "cart-backdrop") closeCart();
     });
-    const generalUrl=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo admin OURSKIN, saya mau tanya stok dan info order.")}`;
-    document.getElementById("header-wa").href=generalUrl;
-    document.getElementById("sticky-wa").href=generalUrl;
-    document.getElementById("open-cart").addEventListener("click",openCart);
-    document.getElementById("cart-fab").addEventListener("click",openCart);
-    document.getElementById("close-cart").addEventListener("click",closeCart);
-    document.getElementById("cart-backdrop").addEventListener("click",e=>{if(e.target.id==="cart-backdrop")closeCart();});
-    document.getElementById("checkout-cart").addEventListener("click",()=>{if(!cart.size){alert("Keranjang masih kosong. Silakan pilih produk terlebih dahulu.");return;}window.open(buildCartMessage(),"_blank","noopener");});
-    document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart();});
+    document.getElementById("checkout-cart")?.addEventListener("click", () => {
+      if (!cart.size) {
+        alert("Keranjang masih kosong. Silakan pilih produk terlebih dahulu.");
+        return;
+      }
+      window.open(buildCartMessage(), "_blank", "noopener");
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeCart();
+    });
+
     updateCart();
   </script>
 </body>
